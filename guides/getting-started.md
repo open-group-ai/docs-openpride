@@ -13,6 +13,12 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 - **Concierge workflows**: plan a weekend, plan with friends, explore a city, prepare an event draft, find a support resource. Anything that changes your data waits for your confirmation and ends with a receipt showing what was done.
 - **Suggest a correction** on any place, event, organization or resource.
 
+## Online and hybrid events
+- An event shows **ways to attend**: in person, online, or both. Each option lists whether you need to register, the registration cutoff with its time zone, price (or "Check with the host" when the price is not stated) and language.
+- On **Discover**, the format control next to the dates narrows results to in person, online or hybrid. For online events, start times are read in your own time zone. A city search can also include online events with **Also look online**; those are labelled as online.
+- When an event is both in person and online, you can save **which way you plan to attend**. It is saved privately: other plan members, hosts and shared links never see it, and you can change or clear it. If the host later changes or withdraws that option, OpenPride tells you what changed.
+- OpenPride links only to the host's public event page. It never stores meeting-room links, passcodes or invitations; pasting one into capture or the Concierge is refused.
+
 ## Privacy
 OpenPride never asks for your sexual orientation, gender identity or pronouns, never shows member location on maps, and keeps profiles, groups, plans and Passport entries private unless you choose to share. You can export or delete your data from My Life → Privacy.
 
