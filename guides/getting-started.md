@@ -15,7 +15,7 @@ Choose **Sign up by email link** and enter your address. Open the link within 20
 Already a member? Request a sign-in link instead. Open it and select **Sign in**. Ignore unexpected links.
 
 ## With a free account
-- **RSVP** to events published on OpenPride. Events imported from OpenParty link to OpenParty for RSVPs and tickets.
+- **RSVP** to events published on OpenPride. The spot count updates when OpenPride confirms your choice. If you cancel, the next person on the waitlist may take your spot immediately. Events imported from OpenParty link to OpenParty for RSVPs and tickets.
 - **Pride Passport** (in My Life) keeps saved places, experiences, notes and self-reported check-ins. It is private by default. You can pause it, set a retention period, export it or delete everything, and share single items with a link you can revoke at any time.
 - **Plans**: create a plan, add events and places, invite friends with a link that expires and can be revoked, and vote on what to do. You choose whether other plan members see your profile and attendance. Plans export to your calendar (.ics).
 - **Concierge workflows**: plan a weekend, plan with friends, explore a city, prepare an event draft, find a support resource. Anything that changes your data waits for your confirmation and ends with a receipt showing what was done.
