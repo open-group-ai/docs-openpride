@@ -38,6 +38,14 @@ New or changed matches appear in your OpenPride inbox. The notice contains a cou
 
 On the web, go to **My life → Saved → Saved searches**. Edit the criteria, pause updates, extend the search or delete it. If another device changed the search, refresh and review its current settings before saving. Deleting the search stops future alerts.
 
+## Share a search and follow changes
+
+When you copy a Discover link on the web, it can include the city, dates, format and price. Your search words and your family, alcohol-free and accessibility filters stay out of the link. Someone opening it may see more events than you did.
+
+In **My life → Saved**, you can mute updates for a series without losing your follow. Resume them there or unfollow the series. If an event changes and you follow it in more than one way, look for one update. Check any plan with change alerts turned on first.
+
+Starting a new Concierge conversation clears your current draft. A reply still in progress belongs to the earlier conversation.
+
 ## Review a Concierge suggestion
 
 Check the event details and select only the actions you want. Saving an event, creating a private plan and requesting attendance are separate choices. Review the receipt after confirming. A waiting list means you still need a place. If you lost the connection, retry the same selection on the same proposal. If the event changed or the proposal expired, search again and check the new details.
