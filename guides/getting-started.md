@@ -30,6 +30,16 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 - When an event is both in person and online, you can save **which way you plan to attend**. It is saved privately: other plan members, hosts and shared links never see it, and you can change or clear it. If the host later changes or withdraws that option, OpenPride tells you what changed.
 - OpenPride links only to the host's public event page. It never stores meeting-room links, passcodes or invitations; pasting one into capture or the Concierge is refused.
 
+## When nothing matches
+
+If Concierge offers a private alert, review the city, type of event, price and time window before saving. The alert uses a rolling window. Exact dates and personal accessibility or atmosphere preferences stay out of it. Check those details on each event. You can stop the alert at any time.
+
+When signed in, you can see how many AI calls remain in your rolling 24-hour allowance. A request refused before it reaches the provider leaves that count unchanged. Basic discovery remains free.
+
+## Getting there in Lisbon
+
+Some public event pages suggest a nearby Metro station and lines using the approximate event location. Check [Metropolitano de Lisboa](https://www.metrolisboa.pt/) for current service and step-free access before travelling. The suggestion uses a [published station list](https://dados.gov.pt/en/datasets/gtfs-do-metropolitano-de-lisboa) and does not track your location or show live arrivals.
+
 ## Privacy
 OpenPride never asks for your sexual orientation, gender identity or pronouns, never shows member location on maps, and keeps profiles, groups, plans and Passport entries private unless you choose to share. You can export or delete your data from My Life → Privacy.
 
