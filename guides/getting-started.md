@@ -114,3 +114,7 @@ OpenPride never asks for your sexual orientation, gender identity or pronouns, n
 Open a private plan to turn on change alerts. In Notifications, filter by category, choose a plan or show unread alerts. Quiet hours pause push notifications while keeping messages in your inbox.
 
 Marking an update as seen clears it for you. If you own the plan, you can keep the latest event details for everyone or choose **Replace event**. Check the new time, venue and travel conflicts before confirming. The stop keeps its notes and votes. Refresh the plan if it changed during review.
+
+## Series dates in the upcoming iOS update
+
+Open a recurring event and choose all dates. On iPhone, pick a date in the sheet. On iPad, select a date to see its details alongside the list when space allows. Check the time and price before you commit. Following a series privately does not reserve a place. VoiceOver announces when you follow, stop following, mute or resume updates.
