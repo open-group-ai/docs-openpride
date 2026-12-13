@@ -87,6 +87,12 @@ Adding a calendar copy is a one-time action. Subscribe to your private calendar 
 
 Verified organizers can submit a public calendar for review. Use a public link without an access token. When you repeat an event, review the draft dates and leave out exceptions before creating drafts.
 
+## Keep your next stops handy
+
+Open your plan while connected and select **Save for offline use**. Keep that tab open. If you lose service, check the last update and expiry before relying on the times. The temporary view leaves out private notes and participants. Use **Remove offline view** to clear it. Closing or reloading the tab loses the copy.
+
+Reconnect to check changes and confirm a new plan. A suggested Lisbon Metro station is based on an approximate public location. Check service and access with the operator before travelling.
+
 ## Privacy
 OpenPride never asks for your sexual orientation, gender identity or pronouns, never shows member location on maps, and keeps profiles, groups, plans and Passport entries private unless you choose to share. You can export or delete your data from My Life → Privacy.
 
