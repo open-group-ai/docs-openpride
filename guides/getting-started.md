@@ -7,6 +7,12 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 - When the homepage has no upcoming events, choose **Support resources** to browse the directory. Organizers can choose **Publish an event** to submit a listing.
 - **Pride Concierge** answers questions using only published OpenPride data. It never invents events, opening hours or availability.
 
+## Sign up by email
+
+Choose **Sign up by email link** and enter your address. Open the link within 20 minutes, enter the same email, choose a display name and review the terms before accepting. The link works once. Keep it private.
+
+Already a member? Request a sign-in link instead. Open it and select **Sign in**. Ignore unexpected links.
+
 ## With a free account
 - **RSVP** to events published on OpenPride. Events imported from OpenParty link to OpenParty for RSVPs and tickets.
 - **Pride Passport** (in My Life) keeps saved places, experiences, notes and self-reported check-ins. It is private by default. You can pause it, set a retention period, export it or delete everything, and share single items with a link you can revoke at any time.
