@@ -79,6 +79,14 @@ A group may require approval before you can participate. Sending the same reques
 
 Some public event pages suggest a nearby Metro station and lines using the approximate event location. Check [Metropolitano de Lisboa](https://www.metrolisboa.pt/) for current service and step-free access before travelling. The suggestion uses a [published station list](https://dados.gov.pt/en/datasets/gtfs-do-metropolitano-de-lisboa) and does not track your location or show live arrivals.
 
+## Choose a date
+
+Discover shows the next matching date for each series. Select **Show every matching date** to compare dates separately. Open a date to check its time, location and price before adding it to a plan. When you review a shared schedule, check the selected date before saving.
+
+Adding a calendar copy is a one-time action. Subscribe to your private calendar for updates to saved dates. Keep the subscription link private. Following a series alone does not add every date to your calendar.
+
+Verified organizers can submit a public calendar for review. Use a public link without an access token. When you repeat an event, review the draft dates and leave out exceptions before creating drafts.
+
 ## Privacy
 OpenPride never asks for your sexual orientation, gender identity or pronouns, never shows member location on maps, and keeps profiles, groups, plans and Passport entries private unless you choose to share. You can export or delete your data from My Life → Privacy.
 
