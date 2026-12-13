@@ -32,6 +32,8 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## When nothing matches
 
+Try “Plan my weekend in Lisbon, alcohol-free.” Lisbon finds Lisboa, and Oporto finds Porto. The weekend suggestion includes events through Sunday night in Portugal. Alcohol-free events may still have a ticket price. Add “free admission” if you also want to avoid a ticket charge.
+
 On the web, select **Edit search** to put the original question back in the composer. Change one detail and send again. For example, you can change the date while keeping Porto, family-friendly and alcohol-free. The Spanish suggestion uses “Oporto” for the same city.
 
 When you ask from the homepage, your question stays out of the web address. Copying the link won’t share your question. Older links that include a question open it for editing. Review the text before you send.
