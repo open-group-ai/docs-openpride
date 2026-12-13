@@ -32,6 +32,10 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## When nothing matches
 
+On the web, select **Edit search** to put the original question back in the composer. Change one detail and send again. For example, you can change the date while keeping Porto, family-friendly and alcohol-free. The Spanish suggestion uses “Oporto” for the same city.
+
+When you ask from the homepage, your question stays out of the web address. Copying the link won’t share your question. Older links that include a question open it for editing. Review the text before you send.
+
 Choose a private alert in Discover or when Concierge offers one. Check the city, category, attendance format, price and expiry before saving. An online search can include events from any city. The search looks ahead 7, 14, 30 or 60 days from today. Exact dates, your question, accessibility needs, family and alcohol-free filters stay out of the alert. Check those details on each event.
 
 New or changed matches appear in your OpenPride inbox. The notice contains a count. Open it to see what still matches. An event that was cancelled, hidden or moved outside the window may have disappeared.
