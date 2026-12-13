@@ -107,3 +107,9 @@ OpenPride never asks for your sexual orientation, gender identity or pronouns, n
 - Linking an OpenMedia account and creator campaigns.
 - RSVPs or tickets for OpenParty events inside OpenPride.
 - Public downloads from the App Store or Google Play.
+
+## Plan changes in the upcoming iOS update
+
+Open a private plan to turn on change alerts. In Notifications, filter by category, choose a plan or show unread alerts. Quiet hours pause push notifications while keeping messages in your inbox.
+
+Marking an update as seen clears it for you. If you own the plan, you can keep the latest event details for everyone or choose **Replace event**. Check the new time, venue and travel conflicts before confirming. The stop keeps its notes and votes. Refresh the plan if it changed during review.
