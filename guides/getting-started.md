@@ -32,9 +32,27 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## When nothing matches
 
-If Concierge offers a private alert, review the city, type of event, price and time window before saving. The alert uses a rolling window. Exact dates and personal accessibility or atmosphere preferences stay out of it. Check those details on each event. You can stop the alert at any time.
+Choose a private alert in Discover or when Concierge offers one. Check the city, category, attendance format, price and expiry before saving. An online search can include events from any city. The search looks ahead 7, 14, 30 or 60 days from today. Exact dates, your question, accessibility needs, family and alcohol-free filters stay out of the alert. Check those details on each event.
+
+New or changed matches appear in your OpenPride inbox. The notice contains a count. Open it to see what still matches. An event that was cancelled, hidden or moved outside the window may have disappeared.
+
+On the web, go to **My life → Saved → Saved searches**. Edit the criteria, pause updates, extend the search or delete it. If another device changed the search, refresh and review its current settings before saving. Deleting the search stops future alerts.
+
+## Review a Concierge suggestion
+
+Check the event details and select only the actions you want. Saving an event, creating a private plan and requesting attendance are separate choices. Review the receipt after confirming. A waiting list means you still need a place. If you lost the connection, retry the same selection on the same proposal. If the event changed or the proposal expired, search again and check the new details.
 
 When signed in, you can see how many AI calls remain in your rolling 24-hour allowance. A request refused before it reaches the provider leaves that count unchanged. Basic discovery remains free.
+
+## Review a draft before publishing
+
+Save your edits, including any changes to attendance options. Choose **Review before publishing** and check the saved version, who can see it, the date and time zone, price, access information and source links. Review any possible duplicates. If an existing listing covers the same event, return to that listing to correct it.
+
+Only confirm if you have permission to publish the text and images to the audience shown. Choose **Publish** to make the event available. Reviews expire after 15 minutes. If the draft changes, reopen the review and check the latest details. If you have an older organizer page open, refresh it first after saving any changes.
+
+## Group privacy
+
+A group may require approval before you can participate. Sending the same request again does not bypass a pending decision. Blocking someone limits what each of you can see in the group, including comments and member lists.
 
 ## Getting there in Lisbon
 
@@ -47,4 +65,4 @@ OpenPride never asks for your sexual orientation, gender identity or pronouns, n
 - Paid plans (nothing is on sale).
 - Linking an OpenMedia account and creator campaigns.
 - RSVPs or tickets for OpenParty events inside OpenPride.
-- The iOS app on the App Store.
+- Public downloads from the App Store or Google Play.
