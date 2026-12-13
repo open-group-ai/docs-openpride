@@ -4,6 +4,7 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## Without an account
 - **Explore** events, cities, places, organizations, resources and news. Each listing shows where its information came from and when it was last checked.
+- On a phone, open **Filters** in Discover. Changes take effect as you make them. **Close** returns to the filter button and **Apply filters** moves to the results. Use **Clear filters** to undo your selections.
 - When the homepage has no upcoming events, choose **Support resources** to browse the directory. Organizers can choose **Publish an event** to submit a listing.
 - **Pride Concierge** answers questions using only published OpenPride data. It never invents events, opening hours or availability.
 
