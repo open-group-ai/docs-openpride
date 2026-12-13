@@ -20,6 +20,12 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 3. Save an event to a private plan and opt in to change alerts. Check the plan for updates before leaving. A cancelled event cannot be added to a new calendar download. An existing calendar subscription can still carry a cancellation.
 4. To review a link from elsewhere, use [Capture](https://openpride.run/capture). Share a public event page. Keep private invitations, meeting links and passwords out of the form. Review the cleaned link and confirm the plan before saving.
 
+## Check whether a venue works for you
+
+In Pride Concierge, open the shortlist and select what matters, such as step-free entry or seating. Pick a city and dates. The dates follow each event’s local time. Changing a selection clears the old results. Run the search again to see the new matches.
+
+Check **Before you go** on the event page. A venue may have an accessible entrance while the event uses a different room. If a detail is uncertain, check the source or ask the organizer before making plans. Your shortlist choices stay out of shared links and AI prompts.
+
 ## Let an assistant read your information
 
 [Agents – Start here!](https://openpride.run/agents) explains what an assistant can read publicly. For access to your own information, issue a time-limited token in Privacy. Give it only to an assistant you trust. You can revoke one token or all of them. Assistants using these tokens cannot change plans or send invitations.
