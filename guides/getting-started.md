@@ -130,3 +130,7 @@ Marking an update as seen clears it for you. If you own the plan, you can keep t
 ## Series dates in the upcoming iOS update
 
 Open a recurring event and choose all dates. On iPhone, pick a date in the sheet. On iPad, select a date to see its details alongside the list when space allows. Check the time and price before you commit. Following a series privately does not reserve a place. VoiceOver announces when you follow, stop following, mute or resume updates.
+
+## Home in the upcoming iOS update
+
+Tap **Pride Concierge** on Home to ask a question. On iPad you can also use the sidebar. To join, choose **Sign in or create an account**, then select the option you need.
