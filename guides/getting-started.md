@@ -10,6 +10,8 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## Android preview
 
+Event results update when you pause typing. Tap the magnifying glass or the keyboard search key to search immediately. The × in the search box clears the text and keeps your filters. Choose **Clear** beside **Filters** to reset both. In Pride Concierge, submit the question when you’re ready.
+
 In **Account**, choose **Create an account**. Enter a display name, email and password, then review the terms and privacy policy before accepting. To recover access, choose **Forgot password?** and follow the link in your email.
 
 In **Discover**, choose **More on the web** for cities, places, community, news, Pride Passport and the needs shortlist. Your browser may ask you to sign in again. The same applies to **Privacy and account deletion on the web** in Account.
