@@ -32,6 +32,8 @@ Already a member? Request a sign-in link instead. Open it and select **Sign in**
 
 In Pride Concierge, open the shortlist and select what matters, such as step-free entry or seating. Pick a city and dates. The dates follow each event’s local time. Changing a selection clears the old results. Run the search again to see the new matches.
 
+On the web, check the label beside each need. A result can show **Confirmed** for seating and **Not confirmed** for step-free entry. Read the reason beside any unconfirmed detail before choosing the event.
+
 Check **Before you go** on the event page. A venue may have an accessible entrance while the event uses a different room. If a detail is uncertain, check the source or ask the organizer before making plans. Your shortlist choices stay out of shared links and AI prompts.
 
 ## Let an assistant read your information
