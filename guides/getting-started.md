@@ -10,6 +10,8 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 
 ## Android preview
 
+On Discover cards, **Online** and **In person and online** show how to attend. **No physical venue** appears for online events without a listed place. **Part of a series** means the date belongs to a series. Open the event for details.
+
 Event results update when you pause typing. Tap the magnifying glass or the keyboard search key to search immediately. The × in the search box clears the text and keeps your filters. Choose **Clear** beside **Filters** to reset both. In Pride Concierge, submit the question when you’re ready.
 
 In **Account**, choose **Create an account**. Enter a display name, email and password, then review the terms and privacy policy before accepting. To recover access, choose **Forgot password?** and follow the link in your email.
