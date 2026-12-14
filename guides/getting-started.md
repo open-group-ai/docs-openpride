@@ -8,6 +8,12 @@ OpenPride is a free, public, non-adult LGBTQ+ community and lifestyle platform. 
 - When the homepage has no upcoming events, choose **Support resources** to browse the directory. Organizers can choose **Publish an event** to submit a listing.
 - **Pride Concierge** answers questions using only published OpenPride data. It never invents events, opening hours or availability.
 
+## Android preview
+
+In **Account**, choose **Create an account**. Enter a display name, email and password, then review the terms and privacy policy before accepting. To recover access, choose **Forgot password?** and follow the link in your email.
+
+In **Discover**, choose **More on the web** for cities, places, community, news, Pride Passport and the needs shortlist. Your browser may ask you to sign in again. The same applies to **Privacy and account deletion on the web** in Account.
+
 ## Sign up by email
 
 Choose **Sign up by email link** and enter your address. Open the link within 20 minutes, enter the same email, choose a display name and review the terms before accepting. The link works once. Keep it private.
