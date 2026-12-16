@@ -4,7 +4,7 @@ Product documentation for https://openpride.run.
 
 OpenPride is the global, public, non-adult LGBTQ+ community and lifestyle platform of Open Group.
 
-[Plan an outing · release preview](guides/planning-preview.md)
+[Plan an outing with your private inbox](guides/planning-preview.md)
 
 ## Product guide structure
 
