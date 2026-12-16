@@ -8,6 +8,14 @@ Open [Inbox](https://openpride.run/me/inbox) after signing in. Paste an event li
 
 Your inbox is private. Saving an invitation does not publish it. If a watched page changes, review the change before travelling. A link you share may contain private access details. Check it before sending.
 
+## Add a journey to a saved plan
+
+1. Open the plan and choose **Suggest** → **Travel**. Everyone in the plan can see the route. Use a public meeting point and leave out booking codes and home addresses.
+2. Enter your starting point, destination and dates. Use **one time zone for both times**. If your ticket shows arrival in another zone, convert it first. For an overnight journey, check the arrival date.
+3. Choose **Add travel leg**. Keep the plan handy because the calendar download leaves out travel notes.
+
+Before leaving, open **Know before you go** to check the organizer’s dates and entry rules, venue access, your meeting point and the last service home.
+
 ## Start with a city
 
 1. Tell the planner where and when you want to go. Try “A quiet evening in Lisbon this Saturday, up to €15 per person.”
