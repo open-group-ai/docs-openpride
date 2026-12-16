@@ -1,6 +1,14 @@
 # Plan an outing
 
-**Release preview, 16 December 2026.** These changes are awaiting release. Some cities may have no eligible listings.
+Some cities may have no eligible listings. You can still plan around an invitation you already have.
+
+## Start with your own event
+
+Open [Inbox](https://openpride.run/me/inbox) after signing in. Paste an event link, invitation text or calendar entry, or add a poster. Check the date, time zone and venue against the original before adding the event to a plan. Posters can be hard to read, so confirm any missing details with the organizer.
+
+Your inbox is private. Saving an invitation does not publish it. If a watched page changes, review the change before travelling. A link you share may contain private access details. Check it before sending.
+
+## Start with a city
 
 1. Tell the planner where and when you want to go. Try “A quiet evening in Lisbon this Saturday, up to €15 per person.”
 2. Check the suggested times, admission costs and accessibility notes. Allow time for travel between stops. Check any missing details with the organizer.
