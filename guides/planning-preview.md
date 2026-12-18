@@ -1,6 +1,6 @@
 # Plan an outing
 
-Some cities may have no eligible listings. You can still plan around an invitation you already have.
+Some cities have no events listed yet. You can still plan around an invitation you already have.
 
 ## Start with your own event
 

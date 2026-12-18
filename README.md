@@ -1,29 +1,17 @@
-# OpenPride — Product Documentation
+# OpenPride help
 
-Product documentation for https://openpride.run.
+Help for [OpenPride](https://openpride.run), the free LGBTQ+ events, news and community app from Open Group. OpenPride is public and has no adult content.
 
-OpenPride is the global, public, non-adult LGBTQ+ community and lifestyle platform of Open Group.
+## Guides
 
-[Plan an outing with your private inbox](guides/planning-preview.md)
+- [Getting started](guides/getting-started.md): browse, sign up, find events, alerts, plans and privacy.
+- [Plan an outing](guides/planning-preview.md): save an invitation to your private inbox, add travel and plan around a city.
 
-## Product guide structure
-
-- Product overview and principles
-- Member onboarding, accounts and privacy
-- Home, Discover, Community, News and My Life
-- Events, organizers and volunteers
-- Pride Concierge and AI-assisted workflows
-- Organizations, businesses, creators and partnerships
-- Safety, reporting, moderation and appeals
-- Memberships, pricing and billing
-- Localization and accessibility
-- iOS and web user guides
+Guides for organizers, groups, safety and reporting, memberships, and the iPhone, iPad and Android apps will follow as those features become available.
 
 ## Related repositories
 
-- Product implementation: https://github.com/open-group-ai/openpride
-- Native iOS: https://github.com/open-group-ai/openpride-ios
+- Web app and API: https://github.com/open-group-ai/openpride
+- iPhone and iPad app: https://github.com/open-group-ai/openpride-ios
 - Engineering documentation: https://github.com/open-group-ai/docs-dev-openpride
 - Feature index: https://github.com/open-group-ai/index-openpride
-
-Only document functionality that exists and has been verified. Clearly label planned capabilities and unavailable integrations. Never publish internal engineering notes, secrets, synthetic user claims or unverified service availability in member-facing guides.
