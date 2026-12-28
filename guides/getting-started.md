@@ -120,7 +120,7 @@ You can remove the line after the check. If you change your website, check the n
 
 ## Submit a calendar
 
-Verified organizers can submit a public calendar for review. Use a public link without an access token. When you repeat an event, review the draft dates and leave out exceptions before creating drafts.
+Verified organizers can submit a public calendar for review. Use a public link without an access token. Choose **Show what you can read** to see the upcoming events we find at that link and how many were left out. Nothing is submitted until you choose to. Owners and admins of any group can try this, even before the group is verified. When you repeat an event, review the draft dates and leave out exceptions before creating drafts.
 
 ## Keep your next stops handy
 
