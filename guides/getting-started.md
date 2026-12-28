@@ -106,6 +106,20 @@ Discover shows the next matching date for each series. Select **Show every match
 
 Adding a calendar copy is a one-time action. Subscribe to your private calendar for updates to saved dates. Keep the subscription link private. Following a series alone does not add every date to your calendar.
 
+## Get your organization verified
+
+The OpenPride team checks each organization by hand. Showing that you run its website helps them decide.
+
+1. Add your website to your organization.
+2. Open your organization's team page. Owners and admins see **Show that you run your website** there until the organization is verified.
+3. Copy the line, paste it into the `<head>` of your website and publish it.
+4. Select **Check my website**. Your website must be public and use https.
+5. Write to support with your organization's name.
+
+You can remove the line after the check. If you change your website, check the new one.
+
+## Submit a calendar
+
 Verified organizers can submit a public calendar for review. Use a public link without an access token. When you repeat an event, review the draft dates and leave out exceptions before creating drafts.
 
 ## Keep your next stops handy
