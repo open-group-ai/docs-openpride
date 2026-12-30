@@ -6,5 +6,4 @@ Write concise, accurate, user-facing product documentation. Document only featur
 
 OpenPride is public and non-adult. Documentation must respect member privacy, optional identity disclosure, safety, accessibility and community standards.
 
-Canonical product specification:
-https://github.com/open-group-ai/openpride/blob/develop/prompts/tasks/2026-12-05-openpride-ai-native-lgbtq-community-lifestyle-platform.md
+Read and record work exclusively in the [prompts repository for openpride.run](https://github.com/open-group-ai/prompts/tree/main/findings/openpride.run). Choose the matching app surface and follow the [findings lifecycle](https://github.com/open-group-ai/prompts/blob/main/findings/README.md).
